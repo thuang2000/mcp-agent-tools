@@ -1,0 +1,11 @@
+[project]
+name = "mcp-agent-tools"
+version = "0.1.0"
+description = "Three-tool MCP operations assistant"
+requires-python = ">=3.11,<3.13"
+dependencies = ["mcp>=1.12,<2", "openai>=1.50,<3", "httpx>=0.27,<1", "pydantic>=2,<3", "python-dotenv>=1,<2", "streamlit>=1.36,<2"]
+[dependency-groups]
+dev = ["pytest>=8,<10", "pytest-asyncio>=0.23,<2"]
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+pythonpath = ["."]
